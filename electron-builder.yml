@@ -1,0 +1,15 @@
+appId: com.flux.app
+productName: Flux
+directories:
+  output: dist-app
+  buildResources: build
+files:
+  - "dist/**/*"
+  - "out/**/*"
+  - "package.json"
+mac:
+  target: dmg
+  hardenedRuntime: true
+  entitlements: electron/entitlements.mac.plist
+  entitlementsInherit: electron/entitlements.mac.plist
+  identity: null
